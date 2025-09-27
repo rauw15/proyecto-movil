@@ -1,0 +1,46 @@
+{
+  "memories": [
+    {
+      "id": "1",
+      "title": "Nuestro Primer Encuentro",
+      "date": "14 de Febrero, 2023",
+      "description": "El día que nuestros ojos se encontraron por primera vez en ese café acogedor. Recuerdo perfectamente cómo tu sonrisa iluminó toda la habitación y supe desde ese momento que eras especial. El aroma del café se mezclaba con tu perfume y creaba la magia perfecta.",
+      "imagePath": "assets/images/memory1.jpg"
+    },
+    {
+      "id": "2", 
+      "title": "La Primera Cita",
+      "date": "21 de Febrero, 2023",
+      "description": "Nuestra primera cita en el parque. Caminamos bajo las estrellas mientras compartíamos nuestros sueños y risas. Me contaste sobre tu pasión por la fotografía y yo te hablé de mis aventuras. Fue como si el tiempo se detuviera solo para nosotros.",
+      "imagePath": "assets/images/memory2.jpg"
+    },
+    {
+      "id": "3",
+      "title": "El Día que Dijiste 'Sí'",
+      "date": "15 de Junio, 2023", 
+      "description": "Cuando me preguntaste si quería ser tu novio oficial. Estaba tan nervioso que casi no podía hablar, pero tu mirada me dio todo el valor que necesitaba. Ese día comenzó oficialmente nuestra hermosa historia de amor.",
+      "imagePath": "assets/images/memory3.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Nuestro Primer Viaje Juntos",
+      "date": "10 de Agosto, 2023",
+      "description": "El fin de semana perfecto en la montaña. Despertamos con el sonido de los pájaros, compartimos el desayuno en la terraza y exploramos senderos juntos. Cada momento contigo se convierte en una aventura inolvidable.",
+      "imagePath": "assets/images/memory4.jpg"
+    },
+    {
+      "id": "5",
+      "title": "La Cena Especial",
+      "date": "5 de Noviembre, 2023",
+      "description": "Cuando cocinaste para mí por primera vez. Aunque el arroz se quemó un poco, fue la cena más deliciosa que he probado porque la hiciste con amor. Rimos tanto esa noche que mis mejillas dolían de tanto sonreír.",
+      "imagePath": "assets/images/memory5.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Nuestra Tradición de Películas",
+      "date": "20 de Diciembre, 2023",
+      "description": "Nuestros viernes de películas románticas con palomitas caseras. Me encanta cómo siempre eliges las películas más tiernas y cómo lloras en las mismas escenas. Eres la compañía perfecta para cualquier aventura, incluso las de Netflix.",
+      "imagePath": "assets/images/memory6.jpg"
+    }
+  ]
+}

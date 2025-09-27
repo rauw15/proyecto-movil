@@ -1,0 +1,18 @@
+IMÁGENES ROMÁNTICAS REQUERIDAS:
+
+Para completar la aplicación, necesitas agregar las siguientes imágenes en esta carpeta:
+
+1. memory1.jpg - Imagen de un café acogedor o pareja en café
+2. memory2.jpg - Imagen de un parque nocturno o pareja caminando
+3. memory3.jpg - Imagen romántica de pareja o corazones
+4. memory4.jpg - Imagen de montañas o pareja en viaje
+5. memory5.jpg - Imagen de cena romántica o cocina
+6. memory6.jpg - Imagen de pareja viendo películas o sala cómoda
+
+Las imágenes deben ser:
+- Formato JPG o PNG
+- Resolución recomendada: 400x300 píxeles
+- Tema romántico y acogedor
+- Colores suaves (rosas, corales, blancos)
+
+Por ahora, la aplicación funcionará sin las imágenes reales, mostrando placeholders.
